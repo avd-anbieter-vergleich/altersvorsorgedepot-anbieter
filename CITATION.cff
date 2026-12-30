@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Bitte nennen Sie bei Nutzung der Daten diese Quelle."
+type: dataset
+title: "AVD-Anbieter-Monitor: Anbieter des Altersvorsorgedepots in Deutschland, Stand 30. Dezember 2026"
+authors:
+  - name: "FPV Finanzproduktvergleich GmbH"
+date-released: "2026-12-30"
+doi: 10.5281/zenodo.25786897
+url: "https://altersvorsorgedepot-anbieter-vergleich.de/anbieter-monitor/"
+license: CC-BY-4.0
